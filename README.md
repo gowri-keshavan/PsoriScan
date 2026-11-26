@@ -26,7 +26,7 @@ rigorous evaluation, and a web application that returns a prediction with a visu
 
 | Area | Tools |
 |---|---|
-| Machine learning | TensorFlow/Keras, PyTorch, torchvision, scikit-learn, OpenCV, NumPy, Pillow |
+| Machine learning | TensorFlow/Keras, PyTorch, torchvision, scikit-learn, OpenCV, NumPy |
 | Backend | Python, Flask, Gunicorn |
 | Frontend | React, JavaScript (Create React App) |
 | Quality and delivery | pytest, Jest and Testing Library, GitHub Actions, Docker |
